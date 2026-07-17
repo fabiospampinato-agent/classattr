@@ -23,7 +23,7 @@ It works just like the `classList` API.
 ```ts
 import ClassAttr from 'classattr';
 
-// Let's get a targe telement to manipulate the classes of
+// Let's get a target element to manipulate the classes of
 
 const element = document.body;
 
